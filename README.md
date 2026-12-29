@@ -10,5 +10,5 @@
 
 ## 參考資料
 
-可邦學長：https://great-voice-efd.notion.site/2201242433e88039864af1925dca839f
+可邦學長：https://great-voice-efd.notion.site/2201242433e88039864af1925dca839f /
 By Chenglin & MUSE
