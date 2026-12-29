@@ -8,6 +8,6 @@
 
 - [超大型積體電路概論](超大型積體電路概論/)
 
-## 參考
+## 參考資料
 
-參考可邦學長：https://great-voice-efd.notion.site/2201242433e88039864af1925dca839f
+可邦學長：https://great-voice-efd.notion.site/2201242433e88039864af1925dca839f
